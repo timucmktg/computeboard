@@ -1,0 +1,5 @@
+{
+  "name": "ComputeBoard",
+  "description": "A FinOps control center for WastedCompute.ai to visualize and manage cloud compute savings opportunities from an Airtable base.",
+  "requestFramePermissions": []
+}
